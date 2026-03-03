@@ -1,8 +1,6 @@
 # 🧬 SkillTwin AI  
 ### Digital Career Intelligence System  
 
-> Build Your AI Career Twin. Measure. Analyze. Dominate Placements.
-
 SkillTwin AI is an AI-powered placement readiness platform that creates a **dynamic digital twin** of a student's technical profile using Generative AI.
 
 It analyzes:
@@ -115,36 +113,26 @@ AI generates:
 ## 📸 Screenshots
 
 ### 🏠 Landing Page
-
-```markdown
 ![Landing Page](screenshots/landing.png)
-```
 
 ---
 
 ### 🔍 Resume Intelligence
 
-```markdown
 ![Resume Analysis](screenshots/resume-analysis.png)
 ![Resume Analysis](screenshots/resume-analysis1.png)
-
-```
 
 ---
 
 ### 📊 GitHub Skill Report
 
-```markdown
 ![GitHub Analysis](screenshots/github-analysis.png)
 ![GitHub Analysis](screenshots/github-analysis1.png)
-
-```
 
 ---
 
 ### 🧠 DSA Assessment
 
-```markdown
 ![DSA Assessment](screenshots/dsa-assessment.png)
 ![DSA Assessment](screenshots/dsa-assessment1.png)
 ![DSA Assessment](screenshots/dsa-assessment2.png)
@@ -153,38 +141,30 @@ AI generates:
 ![DSA Assessment](screenshots/dsa-assessment5.png)
 ![DSA Assessment](screenshots/dsa-assessment6.png)
 
-```
 ### 🧠 Interview Simulation
-```markdown
 ![Interview Simulation](screenshots/interview-simulation.png)
 ![Interview Simulation](screenshots/interview-simulation1.png)
 
-```
 ---
 
 ### 📈 Skill Radar Visualization
 
-```markdown
 ![Radar Visualization](screenshots/radar-visualization.png)
-```
 
 ---
 
 ### 🎯 Final Placement Report
 
-```markdown
 ![Final Report](screenshots/final-report.png)
 ![Final Report](screenshots/final-report1.png)
 ![Final Report](screenshots/final-report2.png)
 
-```
 
 ---
 
 # 🏗 System Architecture
 
 ```
-
 User Inputs
 ↓
 Resume + GitHub + DSA + Interview
@@ -196,7 +176,6 @@ Skill Modeling & Scoring
 Digital Twin Visualization
 ↓
 Placement Readiness Report
-
 ````
 
 ---
@@ -204,7 +183,6 @@ Placement Readiness Report
 # 🛠 Tech Stack
 
 - Google Gemini API
-- Google AI Studio (Build Mode)
 - Node.js
 - React / Vite
 - Chart.js
@@ -268,24 +246,12 @@ http://localhost:5173
 7. Review 30-Day Roadmap
 
 ---
-
-# 🏆 Why SkillTwin AI is Unique
-
-Unlike simple resume analyzers, SkillTwin AI:
-
-* Integrates multiple intelligence layers
-* Models skill distribution visually
-* Uses adaptive AI assessments
-* Generates predictive readiness scoring
-* Provides structured improvement strategy
-
-It behaves like a **Career Intelligence Engine**, not just a chatbot.
-
 ---
 
 # 👨‍💻 Author
 
 Jay Shimpi
+
 AI & Data Science Student
 
 ---
